@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-bg: #161616;
+  --color-layer: #262626;
+  --color-layer-2: #393939;
+  --color-line: #393939;
+  --color-muted: #a8a8a8;
+  --color-brand: #0f62fe;
+  --color-brand-hover: #0353e9;
+  --color-link: #78a9ff;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: #f4f4f4;
+  font-family: var(--font-sans);
+}
